@@ -12,3 +12,6 @@ pusht_frames.npy
 bench/rh15/repeat*/
 bench/rh45/*.png
 bench/rh45/*.txt
+
+bench/*/inputs/
+*.tmp.npz

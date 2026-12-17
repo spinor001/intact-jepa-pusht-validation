@@ -1,0 +1,13 @@
+period,a,b,different_decisions,a_only,b_only,p_exact
+25,prediction,goal,90,0,0,1.0
+25,prediction,intent,66,0,0,1.0
+25,prediction,action,58,0,0,1.0
+25,goal,intent,148,0,0,1.0
+25,goal,action,104,0,0,1.0
+25,intent,action,68,0,0,1.0
+5,prediction,goal,90,0,0,1.0
+5,prediction,intent,66,0,1,1.0
+5,prediction,action,58,0,0,1.0
+5,goal,intent,148,0,1,1.0
+5,goal,action,104,0,0,1.0
+5,intent,action,68,1,0,1.0
